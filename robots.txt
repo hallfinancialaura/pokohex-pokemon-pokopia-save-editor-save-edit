@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hallfinancialaura.github.io/pokohex-pokemon-pokopia-save-editor-save-edit/sitemap.xml
